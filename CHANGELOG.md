@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.2](https://github.com/certible/superagent-aws-sign/compare/v4.0.1...v4.0.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** pass only the backup secrets ([#57](https://github.com/certible/superagent-aws-sign/issues/57)) ([84a0f75](https://github.com/certible/superagent-aws-sign/commit/84a0f7523cf2765c5fe2e2478af6b60d8331cb27))
+
 ## [4.0.1](https://github.com/certible/superagent-aws-sign/compare/v4.0.0...v4.0.1) (2026-07-18)
 
 
